@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <title>Mixed content page</title>
+    <link rel="stylesheet" href="http://cdn.example.org/insecure.css">
+    <script src="http://cdn.example.org/insecure.js"></script>
+    <script src="/local.js"></script>
+    <script src="/another.js"></script>
+</head>
+<body>
+    <h1>Mixed content</h1>
+    <img src="http://cdn.example.org/insecure.png" alt="Insecure image">
+    <iframe src="http://cdn.example.org/frame.html" title="An insecure frame"></iframe>
+    <div style="color:red">Inline styled</div>
+    <div style="color:blue">Also inline styled</div>
+</body>
+</html>

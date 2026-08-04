@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <title>Broken structured data</title>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"Product","name":"Widget",}</script>
+    <script type="application/ld+json">{"name":"No context and no type"}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","name":"Example"},{"@type":"WebSite","name":"Example"}]}</script>
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Example Duplicate"}</script>
+</head>
+<body>
+    <h1>Structured data problems</h1>
+    <div itemscope itemtype="https://schema.org/Person"><span itemprop="name">Someone</span></div>
+    <div typeof="foaf:Person"><span property="foaf:name">Someone else</span></div>
+</body>
+</html>

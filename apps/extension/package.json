@@ -1,0 +1,42 @@
+{
+    "name": "banksheet-seo-analyzer",
+    "version": "0.2.0",
+    "private": true,
+    "description": "Analyze the SEO quality of a webpage you intentionally choose to inspect.",
+    "type": "module",
+    "scripts": {
+        "dev": "vite build --watch --mode development",
+        "build": "tsc --noEmit && vite build && vite build --config vite.content.config.ts && node scripts/check-no-network.mjs",
+        "typecheck": "tsc --noEmit",
+        "lint": "eslint src tests --max-warnings 0",
+        "test": "vitest run",
+        "test:watch": "vitest",
+        "package": "node scripts/package.mjs",
+        "verify:privacy": "node scripts/check-no-network.mjs",
+        "verify:chrome": "node scripts/verify-chrome-load.mjs"
+    },
+    "dependencies": {
+        "react": "^19.1.0",
+        "react-dom": "^19.1.0"
+    },
+    "devDependencies": {
+        "@eslint/js": "^9.30.0",
+        "@testing-library/dom": "^10.4.0",
+        "@testing-library/jest-dom": "^6.6.3",
+        "@testing-library/react": "^16.3.0",
+        "@testing-library/user-event": "^14.6.1",
+        "@types/chrome": "^0.0.287",
+        "@types/node": "^22.20.1",
+        "@types/react": "^19.1.0",
+        "@types/react-dom": "^19.1.0",
+        "@vitejs/plugin-react": "^4.6.0",
+        "eslint": "^9.30.0",
+        "globals": "^16.2.0",
+        "jsdom": "^26.1.0",
+        "playwright": "^1.56.0",
+        "typescript": "^5.8.0",
+        "typescript-eslint": "^8.35.0",
+        "vite": "^7.0.0",
+        "vitest": "^3.2.0"
+    }
+}

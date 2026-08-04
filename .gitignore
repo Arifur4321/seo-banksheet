@@ -1,0 +1,13 @@
+node_modules/
+dist/
+.DS_Store
+*.log
+.env
+.env.*
+!.env.example
+/apps/web/vendor/
+/apps/extension/dist/
+# Unanchored: the store ZIPs are written to apps/extension/artifacts/, and a
+# leading slash would have matched only a directory at the repository root.
+artifacts/
+_to_delete/
